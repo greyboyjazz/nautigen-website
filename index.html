@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nautigen | Marine Biomolecular Exploration</title>
+  <meta name="description" content="Nautigen Marine Biomolecular Exploration — pioneering sustainable bioprospecting and marine genetic resources.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      background: #0a1628;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      height: 100svh;
+      overflow: hidden;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(5, 15, 35, 0.25);
+    }
+
+    .center-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      white-space: nowrap;
+      animation: fadeIn 1.8s ease forwards;
+      opacity: 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translate(-50%, -47%); }
+      to   { opacity: 1; transform: translate(-50%, -50%); }
+    }
+
+    .center-text h1 {
+      font-weight: 700;
+      font-size: clamp(2rem, 5.5vw, 4.8rem);
+      letter-spacing: 0.10em;
+      color: rgba(255, 255, 255, 1);
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .center-text p {
+      font-weight: 600;
+      font-size: clamp(0.72rem, 1.98vw, 1.73rem);
+      letter-spacing: 0.15em;
+      color: rgba(255, 255, 255, 0.75);
+      text-transform: uppercase;
+      margin-top: 6px;
+    }
+
+    /* Footer */
+    .footer {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 10px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-left {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      font-size: 13px;
+      font-weight: 300;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+    }
+
+    .footer-left a {
+      color: rgba(255, 255, 255, 0.65);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-left a:hover { color: rgba(255, 255, 255, 1); }
+
+    .footer-divider {
+      color: rgba(255, 255, 255, 0.4);
+      margin: 0 10px;
+    }
+
+    .linkedin-link {
+      display: flex;
+      align-items: center;
+    }
+
+    .linkedin-link svg {
+      width: 16px;
+      height: 16px;
+      fill: rgba(255, 255, 255, 0.65);
+      transition: fill 0.3s ease;
+    }
+
+    .linkedin-link:hover svg { fill: rgba(255, 255, 255, 1); }
+
+    .footer-right {
+      font-size: 13px;
+      font-weight: 300;
+      letter-spacing: 0.07em;
+      color: rgba(255, 255, 255, 0.55);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+      .center-text { white-space: normal; padding: 0 20px; }
+
+      .hero { height: 100svh; }
+
+      .footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+        padding: 8px 16px;
+        text-align: center;
+      }
+
+      .footer-left, .footer-right {
+        font-size: 8.5px;
+        white-space: nowrap;
+        letter-spacing: 0.04em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <picture>
+      <source srcset="hero.webp" type="image/webp">
+      <img class="hero-image" src="hero.webp" alt="Open ocean — Nautigen Marine Biomolecular Exploration">
+    </picture>
+
+    <div class="overlay"></div>
+
+    <div class="center-text">
+      <h1>Nautigen</h1>
+      <p>Marine Biomolecular Exploration</p>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;&#110;&#97;&#117;&#116;&#105;&#103;&#101;&#110;&#46;&#99;&#111;&#109;">Contact</a>
+        <span class="footer-divider">|</span>
+        <a class="linkedin-link" href="https://www.linkedin.com/company/105846764" target="_blank" rel="noopener" aria-label="Nautigen on LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.447 20.452H17.21v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.987V9h3.102v1.561h.046c.432-.818 1.487-1.681 3.062-1.681 3.274 0 3.878 2.155 3.878 4.958v6.614zM5.337 7.433a1.8 1.8 0 1 1 0-3.601 1.8 1.8 0 0 1 0 3.601zm1.554 13.019H3.782V9h3.109v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-right">
+        &copy; 2026 Nautigen&reg; Marine Biomolecular Exploration, Inc.
+      </div>
+    </footer>
+  </section>
+</body>
+</html>
